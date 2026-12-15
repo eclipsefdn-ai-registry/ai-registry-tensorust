@@ -1,0 +1,7 @@
+{
+  "pluginId": "com.tensorust/llm-api-prices",
+  "date": "2026-12-15",
+  "source": {
+    "url": "https://github.com/tensorust-ai/llm-api-prices-mcp.git"
+  }
+}

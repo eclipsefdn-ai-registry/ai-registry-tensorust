@@ -1,0 +1,8 @@
+{
+  "skillId": "com.tensorust",
+  "date": "2026-12-15",
+  "source": {
+    "url": "https://github.com/Mattbusel/tensorust-skills.git",
+    "path": "skills/*"
+  }
+}

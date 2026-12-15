@@ -1,0 +1,7 @@
+{
+  "pluginId": "com.tensorust/sanctions-screening",
+  "date": "2026-12-15",
+  "source": {
+    "url": "https://github.com/tensorust-ai/sanctions-screening-mcp.git"
+  }
+}
