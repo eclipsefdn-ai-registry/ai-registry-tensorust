@@ -1,0 +1,11 @@
+{
+  "serverId": "com.tensorust/llm-budget",
+  "date": "2026-12-15",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://budget.tensorust.com/api/budget/mcp",
+    "notes": "Hard LLM budget caps for agents. Signs in through OAuth.",
+    "serverKey": "tensorust-llm-budget"
+  }
+}

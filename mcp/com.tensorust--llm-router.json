@@ -1,0 +1,11 @@
+{
+  "serverId": "com.tensorust/llm-router",
+  "date": "2026-12-15",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://router.tensorust.com/api/mcp",
+    "notes": "Picks the cheapest model that holds quality for a request. Free model list works without a key; routing signs in through OAuth.",
+    "serverKey": "tensorust-llm-router"
+  }
+}

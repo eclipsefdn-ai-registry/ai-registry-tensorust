@@ -1,0 +1,11 @@
+{
+  "serverId": "com.tensorust/llm-cost-audit",
+  "date": "2026-12-15",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://spend.tensorust.com/mcp",
+    "notes": "Audits LLM API spend and finds cheaper equivalents. Signs in through OAuth.",
+    "serverKey": "tensorust-llm-cost-audit"
+  }
+}

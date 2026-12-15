@@ -1,0 +1,11 @@
+{
+  "serverId": "com.tensorust/sanctions-screening",
+  "date": "2026-12-15",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://feed.tensorust.com/mcp",
+    "notes": "Screens names against US, UK, EU and UN restricted-party and sanctions lists. Free screening works without a key; full global and ownership screening needs a Tensorust key (TENSORUST_API_KEY) or signs in through OAuth.",
+    "serverKey": "tensorust-sanctions-screening"
+  }
+}

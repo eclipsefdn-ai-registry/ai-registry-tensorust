@@ -1,0 +1,11 @@
+{
+  "serverId": "com.tensorust/llm-api-prices",
+  "date": "2026-12-15",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://prices.tensorust.com/mcp",
+    "notes": "LLM API prices across providers and hosts. Free lookups work without a key; Pro history and alerts sign in through OAuth.",
+    "serverKey": "tensorust-llm-api-prices"
+  }
+}

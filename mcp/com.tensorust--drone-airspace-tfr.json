@@ -1,0 +1,11 @@
+{
+  "serverId": "com.tensorust/drone-airspace-tfr",
+  "date": "2026-12-15",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://uas.tensorust.com/api/mcp",
+    "notes": "FAA temporary flight restrictions and drone airspace checks. Free checks work without a key; UAS Pro features sign in through OAuth.",
+    "serverKey": "tensorust-drone-airspace-tfr"
+  }
+}
