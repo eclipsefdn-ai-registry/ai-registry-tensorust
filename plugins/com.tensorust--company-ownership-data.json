@@ -1,0 +1,7 @@
+{
+  "pluginId": "com.tensorust/company-ownership-data",
+  "date": "2026-12-15",
+  "source": {
+    "url": "https://github.com/tensorust-ai/company-ownership-data-mcp.git"
+  }
+}
