@@ -1,0 +1,11 @@
+{
+  "serverId": "com.tensorust/coding-agent-memory",
+  "date": "2026-12-15",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://scout.tensorust.com/api/scout/mcp",
+    "notes": "Persistent memory of what worked in a codebase for coding agents. Signs in through OAuth.",
+    "serverKey": "tensorust-coding-agent-memory"
+  }
+}

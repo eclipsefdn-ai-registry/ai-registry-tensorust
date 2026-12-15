@@ -1,0 +1,11 @@
+{
+  "serverId": "com.tensorust/company-ownership-data",
+  "date": "2026-12-15",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://shop.tensorust.com/api/mcp",
+    "notes": "US company ownership and control records from public filings. Free previews work without a key; full data signs in through OAuth.",
+    "serverKey": "tensorust-company-ownership-data"
+  }
+}
