@@ -1,7 +1,7 @@
 {
   "id": "tensorust",
   "name": "Tensorust",
-  "description": "Tensorust publishes hosted MCP servers and Agent Skills that give agents dated, sourced data, such as sanctions and restricted-party screening, LLM API prices and spend audits, drone airspace checks and US company ownership records.",
+  "description": "Tensorust builds Throng for multi-agent code review and pull request verification with Claude Code and Codex. Its developer tools cover prompt regressions, model costs, retry budgets, drone telemetry and live visuals. Hosted MCP servers provide airspace, ownership and sanctions data.",
   "website": "https://tensorust.com",
   "color": "#0E0B24"
 }
