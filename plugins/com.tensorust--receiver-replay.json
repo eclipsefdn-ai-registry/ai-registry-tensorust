@@ -1,0 +1,9 @@
+{
+  "pluginId": "com.tensorust/receiver-replay",
+  "date": "2026-12-18",
+  "source": {
+    "url": "https://github.com/Mattbusel/tensorust-skills.git",
+    "path": "plugins/receiver-replay",
+    "ref": "97142cbeb6a7e68175e6c311a5aa931938d27ac6"
+  }
+}

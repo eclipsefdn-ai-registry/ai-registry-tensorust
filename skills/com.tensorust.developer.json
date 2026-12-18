@@ -1,0 +1,17 @@
+{
+  "skillId": "com.tensorust.developer",
+  "date": "2026-12-18",
+  "source": {
+    "url": "https://github.com/Mattbusel/tensorust-skills.git",
+    "path": [
+      "plugins/throng-review/skills/verify-pull-request",
+      "plugins/prompt-confidence/skills/prompt-confidence",
+      "plugins/customer-llm-cost/skills/customer-llm-cost",
+      "plugins/klv-regression/skills/klv-regression",
+      "plugins/lorenz-vj-loop/skills/lorenz-vj-loop",
+      "plugins/receiver-replay/skills/receiver-replay",
+      "plugins/retry-spend/skills/retry-spend"
+    ],
+    "ref": "97142cbeb6a7e68175e6c311a5aa931938d27ac6"
+  }
+}
